@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
-import { StickyContactBar } from "@/components/layout/sticky-contact-bar";
 import { ScrollRefresh } from "@/components/motion/scroll-refresh";
+import { Preloader } from "@/components/motion/preloader";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -14,6 +15,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Aeronex",
     template: "%s | Aeronex",
@@ -28,11 +30,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${inter.variable} font-sans h-full antialiased`}
     >
-      {/* Bottom padding on mobile clears the sticky contact bar. */}
-      <body className="flex min-h-full flex-col bg-card pb-14 md:pb-0">
+      <body className="flex min-h-full flex-col bg-card">
+        <Preloader />
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-5 focus:top-5 focus:z-50 focus:flex focus:h-12 focus:items-center focus:bg-accent focus:px-6 focus:font-display focus:text-label-caps focus:uppercase focus:text-navy"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-5 focus:top-5 focus:z-50 focus:flex focus:h-12 focus:items-center focus:bg-accent focus:px-6 focus:font-display text-label-caps uppercase text-navy"
         >
           Skip to content
         </a>
@@ -43,7 +45,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Footer />
-        <StickyContactBar />
         <ScrollRefresh />
       </body>
     </html>
