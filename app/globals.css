@@ -1,26 +1,315 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* ==========================================================================
+     A1. Colour — hybrid system.
+     Navy stays the brand anchor. Mint replaces gold as the accent, and the
+     neutral ramp moves off the purple-tinted Material greys onto flat greys so
+     the mint reads clean against them.
+     ========================================================================== */
+
+  /* Dark surfaces. navy is the ground; the -90/-80 steps are the tonal layers
+     that a hairline alone used to carry. */
+  --color-navy: #0a1b3d;
+  --color-navy-90: #16294d;
+  --color-navy-80: #24355c;
+  --color-navy-70: #4a5878;
+
+  /* Accent. Mint is a FILL and a rule, never text on a light surface:
+     #77ffaa on white measures 1.25:1. Where an accent must be read as text on
+     light, `accent-deep` is the token — 9.4:1 on white. */
+  --color-accent: #77ffaa;
+  --color-accent-dim: #4fd98a;
+  --color-accent-deep: #005150;
+
+  /* Secondary accent, for data that must not read as a call to action. */
+  --color-aqua: #00b1d2;
+  --color-aqua-deep: #054d66;
+
+  --color-signal: #d34e24;
+
+  /* Light surfaces. Four steps, which is what a banded section rhythm needs. */
+  --color-surface: #f8f7f9;
+  --color-card: #ffffff;
+  --color-surface-3: #f8f7f9;
+  --color-surface-5: #f3f2f5;
+  --color-surface-10: #e7e5eb;
+  --color-surface-20: #cfccd6;
+
+  --color-ink: #1b1b1e;
+  --color-ink-muted: #45464e;
+  --color-outline: #75777f;
+  --color-outline-variant: #c5c6cf;
+  --color-error: #ba1a1a;
+
+  /* The two hairline weights, as tokens so no component inlines the literal. */
+  --color-rule-card: rgb(10 27 61 / 0.08);
+  --color-rule-field: rgb(10 27 61 / 0.15);
+
+  /* ---------- Material ramp, carried so legacy surfaces keep resolving ---------- */
+  --color-surface-dim: #dbd9dd;
+  --color-surface-bright: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f2f5;
+  --color-surface-container: #e7e5eb;
+  --color-surface-container-high: #e1dfe5;
+  --color-surface-container-highest: #dbd9e0;
+  --color-surface-variant: #e7e5eb;
+  --color-surface-tint: #4f5e83;
+  --color-on-surface: #1b1b1e;
+  --color-on-surface-variant: #45464e;
+  --color-inverse-surface: #303033;
+  --color-inverse-on-surface: #f2f0f3;
+  --color-primary: #0a1b3d;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #0a1b3d;
+  --color-on-primary-container: #7584ac;
+  --color-inverse-primary: #b7c6f1;
+  --color-primary-fixed: #d9e2ff;
+  --color-primary-fixed-dim: #b7c6f1;
+  --color-on-primary-fixed: #091a3c;
+  --color-on-primary-fixed-variant: #37466a;
+  --color-secondary: #005150;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #77ffaa;
+  --color-on-secondary-container: #00332f;
+  --color-secondary-fixed: #b6ffd2;
+  --color-secondary-fixed-dim: #77ffaa;
+  --color-on-secondary-fixed: #00201d;
+  --color-on-secondary-fixed-variant: #005150;
+  --color-tertiary: #054d66;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #00b1d2;
+  --color-on-tertiary-container: #00333f;
+  --color-tertiary-fixed: #b4ecff;
+  --color-tertiary-fixed-dim: #00b1d2;
+  --color-on-tertiary-fixed: #001f28;
+  --color-on-tertiary-fixed-variant: #054d66;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  /* ==========================================================================
+     A2. Typography — modern crisp sans-serif (Inter) across display and body.
+     ========================================================================== */
+  --font-display: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-display-xl: 3.75rem;
+  --text-display-xl--line-height: 1.08;
+  --text-display-xl--font-weight: 800;
+  --text-display-xl--letter-spacing: -0.025em;
+
+  --text-display-lg: 3rem;
+  --text-display-lg--line-height: 1.12;
+  --text-display-lg--font-weight: 800;
+  --text-display-lg--letter-spacing: -0.02em;
+
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 1.2;
+  --text-headline-lg--font-weight: 700;
+  --text-headline-lg--letter-spacing: -0.015em;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 1.3;
+  --text-headline-md--font-weight: 700;
+  --text-headline-md--letter-spacing: -0.01em;
+
+  /* Added. Several components referenced `text-headline-sm` before it existed,
+     so the utility silently did nothing. */
+  --text-headline-sm: 1.25rem;
+  --text-headline-sm--line-height: 1.35;
+  --text-headline-sm--font-weight: 700;
+  --text-headline-sm--letter-spacing: -0.01em;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.6;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 1rem;
+  --text-body-md--line-height: 1.55;
+  --text-body-md--font-weight: 400;
+
+  --text-label-caps: 0.75rem;
+  --text-label-caps--line-height: 1;
+  --text-label-caps--font-weight: 700;
+  --text-label-caps--letter-spacing: 0.12em;
+
+  --text-display-xl-mobile: 2.25rem;
+  --text-display-xl-mobile--line-height: 1.15;
+  --text-display-xl-mobile--font-weight: 800;
+  --text-display-xl-mobile--letter-spacing: -0.02em;
+
+  --text-display-lg-mobile: 2rem;
+  --text-display-lg-mobile--line-height: 1.18;
+  --text-display-lg-mobile--font-weight: 800;
+  --text-display-lg-mobile--letter-spacing: -0.02em;
+
+  --text-headline-lg-mobile: 1.625rem;
+  --text-headline-lg-mobile--line-height: 1.22;
+  --text-headline-lg-mobile--font-weight: 700;
+  --text-headline-lg-mobile--letter-spacing: -0.015em;
+
+  /* ---------- A3. Layout ---------- */
+  --container-page: 80rem;
+
+  /* ---------- A4. Shape ----------
+     Buttons are square, which is the single loudest signal of the reference
+     system. Panels and inputs take 8px. */
+  --radius-*: initial;
+  --radius: 0.25rem;
+  --radius-sm: 0.125rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-full: 9999px;
+
+  /* The namespace is cleared so a stray `shadow-2xl` stays inert, then three
+     named steps are added back. Elevation is opt-in by name only. */
+  --shadow-*: initial;
+  --inset-shadow-*: initial;
+  --drop-shadow-*: initial;
+  --text-shadow-*: initial;
+  --shadow-card: 0 1px 2px rgb(10 27 61 / 0.04), 0 8px 24px rgb(10 27 61 / 0.06);
+  --shadow-lift: 0 2px 4px rgb(10 27 61 / 0.06), 0 16px 40px rgb(10 27 61 / 0.10);
+  --shadow-nav: 0 1px 0 rgb(10 27 61 / 0.06), 0 8px 24px rgb(10 27 61 / 0.08);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--color-card);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-navy);
+    outline-offset: 2px;
+  }
+
+  /* A navy ring is invisible on navy, so the accent takes over there. */
+  .on-navy :focus-visible {
+    outline-color: var(--color-accent);
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-navy);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer utilities {
+  /* Section rhythm, taken from the reference: 40 / 64 / 80px. */
+  .section-y {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .section-y-lg {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  @media (min-width: 640px) {
+    .section-y {
+      padding-top: 4rem;
+      padding-bottom: 4rem;
+    }
+
+    .section-y-lg {
+      padding-top: 5rem;
+      padding-bottom: 5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .section-y {
+      padding-top: 5rem;
+      padding-bottom: 5rem;
+    }
+
+    .section-y-lg {
+      padding-top: 8rem;
+      padding-bottom: 8rem;
+    }
+  }
+
+  .bg-aero-grid {
+    background-image:
+      linear-gradient(to right, rgb(10 27 61 / 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(10 27 61 / 0.04) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .bg-aero-grid-dark {
+    background-image:
+      linear-gradient(to right, rgb(119 255 170 / 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(119 255 170 / 0.07) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .accent-rule-fade {
+    background: linear-gradient(90deg, transparent 0%, var(--color-accent) 25%, var(--color-accent) 75%, transparent 100%);
+    height: 1px;
+  }
+
+  @keyframes radar-beacon {
+    0% {
+      transform: scale(0.95);
+      box-shadow: 0 0 0 0 rgb(211 78 36 / 0.7);
+    }
+
+    70% {
+      transform: scale(1);
+      box-shadow: 0 0 0 10px rgb(211 78 36 / 0);
+    }
+
+    100% {
+      transform: scale(0.95);
+      box-shadow: 0 0 0 0 rgb(211 78 36 / 0);
+    }
+  }
+
+  .animate-radar-beacon {
+    animation: radar-beacon 2s infinite cubic-bezier(0.4, 0, 0.6, 1);
+  }
+
+  @keyframes pulse-soft {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 2.5s infinite ease-in-out;
+  }
+
+  /* Logo strip. Two identical tracks scroll exactly one track width, so the
+     seam lands where the sequence restarts. */
+  @keyframes marquee-track {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  .animate-marquee {
+    animation: marquee-track 42s linear infinite;
+  }
+
+  .marquee-mask {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-marquee,
+    .animate-radar-beacon,
+    .animate-pulse-soft {
+      animation: none;
+    }
+  }
 }
