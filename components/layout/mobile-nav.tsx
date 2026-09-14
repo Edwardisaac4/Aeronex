@@ -191,20 +191,6 @@ export function MobileNav() {
                     );
                   })}
 
-                  {/* Direct Compliance Link */}
-                  <li className="border-b border-white/5 pb-1">
-                    <Link
-                      href="/compliance"
-                      onClick={() => setOpen(false)}
-                      aria-current={isActive("/compliance") ? "page" : undefined}
-                      className={cn(
-                        "flex items-center py-3 font-display text-base font-bold uppercase tracking-wider text-white transition-colors hover:text-accent",
-                        isActive("/compliance") && "text-accent",
-                      )}
-                    >
-                      Compliance
-                    </Link>
-                  </li>
                 </ul>
               </div>
 
@@ -216,7 +202,7 @@ export function MobileNav() {
                     onClick={() => setOpen(false)}
                     className="flex h-12 w-full items-center justify-center bg-accent font-display text-label-caps uppercase text-navy transition-colors hover:bg-white"
                   >
-                    Request a quote
+                    Contact us
                   </Link>
 
                   <div className="grid grid-cols-2 gap-2">
