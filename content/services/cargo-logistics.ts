@@ -3,62 +3,63 @@ import type { Service } from "@/types/service";
 export const cargoLogistics: Service = {
   ref: "01",
   slug: "cargo-logistics",
-  name: "Cargo Logistics & Freight",
-  h1: "Air freight from Lagos, consolidated and cleared",
+  name: "Logistics & Supply Chain",
+  category: "core",
+  h1: "Logistics & supply chain management across Nigeria and global lanes",
   summary:
-    "Consolidated export and import air freight moved through MMIA under single-point coordination.",
+    "End-to-end coordination covering cargo management, warehousing, general haulage, last-mile delivery and transportation logistics.",
   image: {
     src: "/images/services/cargo-logistics.jpg",
-    alt: "Commercial Boeing cargo freighter loading containerized pallets at Murtala Muhammed Airport",
+    alt: "Modern logistics distribution center with freight haulage fleet, automated warehousing, and cargo handling",
   },
   intro:
-    "Aeronex books, builds and moves air freight through Murtala Muhammed International Airport. Shipments are rated against live carrier capacity, consolidated where the lane allows it, documented once, and handed to the airline as a complete file. A single coordinator owns the shipment from booking to release, so the answer to where is my cargo does not depend on which office you reach.",
+    "Aeronex delivers end-to-end supply chain coordination that bridges air, sea, road, and warehousing into a synchronized operational pipeline. Rather than juggling disconnected freight forwarders, truckers, and warehouse operators, our clients operate through single-point accountability — with real-time milestone tracking, unified documentation, and direct custody control from origin to final destination.",
   scope: [
-    "Export air freight from Lagos to Europe, North America, Middle East, and regional African hubs",
-    "Import handling, customs verification, and immediate airside release at MMIA",
-    "Cargo consolidation and deconsolidation under single-point coordination",
-    "Air waybill preparation, commercial documentation, and carrier lodgement",
-    "Customs clearing, tariff classification, and statutory documentation filing",
-    "Perishable, pharmaceutical, and temperature-controlled cargo handling",
-    "Dangerous goods (DGR) packaging, labeling, and compliance acceptance",
-    "Bonded warehousing and secure airside staging at Lagos airport",
-    "Dedicated road transport between the airport and consignee facilities across Nigeria",
+    "End-to-end supply chain planning, freight consolidation, and multimodal routing",
+    "Comprehensive cargo management across air freight, ocean containers, and road freight",
+    "Secure warehousing, inventory staging, and bonded storage facilities",
+    "Nationwide general haulage, dedicated truckload, and regional distribution",
+    "Last-mile delivery and localized transport logistics across Nigeria",
+    "Air waybill, bill of lading, and unified shipping documentation filing",
+    "Customs verification, tariff clearance, and regulatory compliance administration",
+    "Temperature-sensitive, high-value, and specialized cargo handling protocols",
+    "Single named coordinator managing the consignment from booking through to final release",
   ],
   sequence: [
     {
       code: "01",
-      title: "Booking and rating",
+      title: "Planning & routing",
       detail:
-        "You send the commodity, weight, dimensions and lane. We quote against available carrier capacity out of Lagos and confirm the routing before anything moves.",
+        "You provide commodity specifications, volume, origin, destination, and transit requirements. We evaluate multimodal freight lanes, warehousing, and haulage capacity to confirm an optimal end-to-end plan.",
     },
     {
       code: "02",
-      title: "Acceptance and documentation",
+      title: "Acceptance & documentation",
       detail:
-        "Cargo is received, weighed and checked against the packing list. The air waybill and supporting documents are prepared and lodged with the carrier as one file.",
+        "Cargo is received, verified against packing lists, and staged in secure warehousing. Shipping manifests, waybills, bills of lading, and statutory customs filings are prepared as a single file.",
     },
     {
       code: "03",
-      title: "Uplift",
+      title: "Transit & dispatch",
       detail:
-        "The shipment is tendered to the airline and flown. You get the master and house waybill numbers and a confirmation of the flight it left on.",
+        "The consignment is dispatched across air, ocean, or dedicated road haulage. Milestone tracking and real-time transit updates are reported to you under single-point coordination.",
     },
     {
       code: "04",
-      title: "Arrival and release",
+      title: "Arrival, clearance & delivery",
       detail:
-        "At destination the shipment is broken down, cleared and released to the consignee, with the release documents returned to you.",
+        "At destination, goods are cleared through customs, deconsolidated where required, and delivered to final warehouse or consignee facilities with signed proof of delivery.",
     },
   ],
   seo: {
-    title: "Air Freight Lagos | Cargo Logistics | Aeronex",
+    title: "Logistics & Supply Chain Nigeria | Freight & Haulage | Aeronex",
     description:
-      "Air freight Lagos, handled from a hangar at MMIA. Export and import consolidation, documentation and release under one coordinator. Ask for a rate.",
-    primary: "air freight Lagos, cargo consolidation Nigeria",
+      "End-to-end logistics and supply chain management across Nigeria: multimodal air and ocean freight, warehousing, general haulage, and last-mile delivery.",
+    primary: "logistics supply chain management Nigeria",
     supporting: [
-      "export air cargo Lagos",
-      "import clearing Lagos",
-      "perishable cargo Nigeria",
+      "freight haulage Lagos",
+      "cargo warehousing Nigeria",
+      "multimodal logistics Nigeria",
     ],
   },
 };

@@ -1,26 +1,27 @@
 import type { Service } from "@/types/service";
 
 export const generalTrading: Service = {
-  ref: "06",
+  ref: "04",
   slug: "general-trading",
   name: "General Trading",
-  h1: "A general trading company in Nigeria, with the freight in-house",
+  category: "core",
+  h1: "International marketing, wholesale distribution & general trading",
   summary:
-    "Import and export merchandise trading backed by in-house international freight chains.",
+    "Marketing, sales, import, export, wholesale, retail and distribution of permitted goods, merchandise and commodities.",
   image: {
     src: "/images/services/general-trading.jpg",
-    alt: "Multimodal logistics hub with cargo planes, shipping containers, and transport fleet",
+    alt: "Global maritime container port terminal with shipping vessels, cargo cranes, and freight distribution",
   },
   intro:
-    "Aeronex trades goods into and out of Nigeria as principal. The commercial side is straightforward — buy, ship, clear, sell — and the difficulty sits in the movement, which is the part of the chain we already run. Buyers deal with one counterparty for the goods and the delivery rather than reconciling a supplier against a forwarder.",
+    "Aeronex operates as a licensed principal across domestic and cross-border commercial trading. By uniting international commodity sourcing, wholesale supply, and dedicated import/export clearance under one corporate roof, we remove the counterparty friction of managing multiple intermediaries across global trade lanes.",
   scope: [
-    "Import and export of general merchandise and industrial products as principal",
-    "Industrial machinery, commercial commodities, and technical equipment",
-    "Supply against a firm purchase order, with the freight leg handled in-house",
-    "Letter of credit, documentary collection, and international trade finance documentation",
-    "Import and export statutory licensing and clearing paperwork",
-    "Specialized documentation and regulatory compliance for controlled commodities",
-    "Direct delivery into Lagos and distribution nationwide across Nigeria",
+    "Marketing, sales, import, and export of permitted goods and commercial merchandise",
+    "Wholesale, retail, and regional distribution of industrial materials and commodities",
+    "Direct supply against commercial purchase orders with end-to-end freight integration",
+    "Letters of Credit (LC), trade finance documentation, and bill of collection processing",
+    "Statutory import licensing, customs clearance, and Form M / PAAR filing support",
+    "Structured warehousing, nationwide transport, and regional distribution across Nigeria",
+    "Compliance verification and quality certification for permitted commercial imports",
   ],
   sequence: [
     {

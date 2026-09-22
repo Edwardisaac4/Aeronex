@@ -31,6 +31,7 @@ export interface Service {
   ref: ServiceRef;
   slug: ServiceSlug;
   name: ServiceName;
+  category?: "core" | "specialized";
   /**
    * The page heading, when it must differ from the service name. Section 13 requires the
    * primary term in the h1, and "Aviation Support Services" does not contain AOG. Falls back

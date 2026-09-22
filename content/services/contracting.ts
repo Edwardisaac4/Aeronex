@@ -1,59 +1,60 @@
 import type { Service } from "@/types/service";
 
 export const contracting: Service = {
-  ref: "05",
+  ref: "03",
   slug: "contracting",
-  name: "Contracting Services",
-  h1: "Aviation contracting in Nigeria, on live sites",
+  name: "Contracting & Projects",
+  category: "core",
+  h1: "Commercial contracting, project management & engineering support",
   summary:
-    "Facility, airside, and engineering project execution delivered by qualified site teams.",
+    "General contracting, project management, technical service support and operational consulting across commercial and corporate assignments.",
   image: {
     src: "/images/services/contracting.jpg",
-    alt: "Engineering project managers reviewing blueprints inside aircraft hangar facility",
+    alt: "Senior project directors and civil engineers reviewing architectural blueprints on an active development site",
   },
   intro:
-    "Aeronex takes contracting work where the site conditions are the difficulty — an operational airport, a live facility, a restricted area with its own access regime. Scope, programme and cost are agreed in writing before mobilisation, and a named site contact stays with the job to close. Work is executed by our own team and by subcontractors we have used before, never by whoever is available on the day.",
+    "Aeronex manages general contracting and project execution where technical rigor, timeline discipline, and strict site coordination are non-negotiable. From corporate facility fit-outs and civil installations to technical service support and operational consulting, we deploy qualified engineering teams with defined responsibilities and clear delivery milestones.",
   scope: [
-    "Facility maintenance and refurbishment on aviation and industrial sites",
-    "Fit-out of offices, stores and operational buildings",
-    "Civil, structural, and architectural construction works",
-    "Mechanical and electrical (M&E) installations and engineering works",
-    "Airside and restricted zone project execution under FAAN safety protocols",
-    "Rigorous health, safety, and environment (HSE) management standards",
-    "Project scheduling, milestone tracking, and transparent progress reporting",
-    "Turnkey delivery of commercial and industrial infrastructure projects",
+    "General contracting and project management across commercial and industrial developments",
+    "Technical service support, engineering supervision, and contractor coordination",
+    "Operational consulting, facility planning, and site logistical assessments",
+    "Commercial fit-outs, structural refurbishments, and architectural execution",
+    "Mechanical, electrical, and plumbing (MEP) installations and site utility engineering",
+    "Comprehensive Health, Safety & Environment (HSE) management protocols",
+    "Detailed bill of quantities (BOQ), milestone scheduling, and cost control",
+    "Turnkey delivery with complete as-built documentation and formal commissioning",
   ],
   sequence: [
     {
       code: "01",
-      title: "Site survey",
+      title: "Site survey & brief",
       detail:
-        "We visit, measure and record the site conditions, the access regime and the constraints that will govern the programme.",
+        "We assess site parameters, review technical drawings, evaluate access constraints, and establish project parameters.",
     },
     {
       code: "02",
-      title: "Scope and programme",
+      title: "Scope & programme",
       detail:
-        "You get a written scope, a bill of quantities and a dated programme. Anything excluded is stated as excluded rather than assumed.",
+        "You receive a comprehensive bill of quantities, detailed project milestones, and a fixed execution schedule.",
     },
     {
       code: "03",
-      title: "Mobilise and execute",
+      title: "Mobilisation & execution",
       detail:
-        "The team, permits and materials are mobilised to the agreed date, and progress is reported against the programme on a fixed cycle.",
+        "Engineering personnel, machinery, and materials mobilise on schedule, with progress tracked against agreed deliverables.",
     },
     {
       code: "04",
-      title: "Handover",
+      title: "Inspection & handover",
       detail:
-        "The works are inspected against the scope, defects are cleared, and the site is handed back with the as-built records and certificates.",
+        "Works undergo rigorous quality inspection against specifications before formal client sign-off and as-built handover.",
     },
   ],
   seo: {
-    title: "Aviation Contracting Nigeria | Aeronex",
+    title: "Contracting & Projects Nigeria | Aeronex",
     description:
-      "Aviation contracting Nigeria: facility and fit-out works on live airport and industrial sites in Lagos, against a fixed scope and programme. Get a survey.",
-    primary: "aviation contracting Nigeria",
-    supporting: ["facility contracting Lagos"],
+      "General contracting, project management, and technical consulting across commercial and industrial assignments in Nigeria.",
+    primary: "general contracting Nigeria, project management Lagos",
+    supporting: ["commercial contracting Nigeria", "technical consulting Lagos"],
   },
 };

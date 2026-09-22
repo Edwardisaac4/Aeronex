@@ -395,7 +395,7 @@ export default function AboutPage() {
               <div data-reveal className="col-span-12 opacity-0 lg:col-span-6">
                 <SectionHeader
                   overline="Multi-Disciplinary Scope"
-                  title="Six integrated disciplines under one roof"
+                  title="Seven integrated disciplines under one roof"
                 >
                   {COMPANY.positioning}
                 </SectionHeader>

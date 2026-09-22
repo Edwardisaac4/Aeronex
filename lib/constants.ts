@@ -19,12 +19,62 @@ export const COMPANY = {
 } as const;
 
 export const SERVICES = [
-  { ref: "01", slug: "cargo-logistics", name: "Cargo Logistics & Freight" },
-  { ref: "02", slug: "aviation-support", name: "Aviation Support Services" },
-  { ref: "03", slug: "airline-agency", name: "Foreign Airline Agency" },
-  { ref: "04", slug: "procurement", name: "Strategic Procurement" },
-  { ref: "05", slug: "contracting", name: "Contracting Services" },
-  { ref: "06", slug: "general-trading", name: "General Trading" },
+  {
+    ref: "01",
+    slug: "cargo-logistics",
+    name: "Logistics & Supply Chain",
+    category: "core",
+    short:
+      "End-to-end coordination covering cargo management, warehousing, general haulage, last-mile delivery and transportation logistics.",
+  },
+  {
+    ref: "02",
+    slug: "procurement",
+    name: "Strategic Procurement",
+    category: "core",
+    short:
+      "Sourcing, purchasing and supply of industrial, commercial and technical equipment, goods, materials and related requirements.",
+  },
+  {
+    ref: "03",
+    slug: "contracting",
+    name: "Contracting & Projects",
+    category: "core",
+    short:
+      "General contracting, project management, technical service support and operational consulting across commercial and corporate assignments.",
+  },
+  {
+    ref: "04",
+    slug: "general-trading",
+    name: "General Trading",
+    category: "core",
+    short:
+      "Marketing, sales, import, export, wholesale, retail and distribution of permitted goods, merchandise and commodities.",
+  },
+  {
+    ref: "05",
+    slug: "aviation-support",
+    name: "Aviation & Travel Support",
+    category: "specialized",
+    short:
+      "Flight reservation, routing and ticketing for domestic and international travel, including booking, rebooking, travel scheduling, group and corporate travel coordination, travel advisory and related air transportation logistics.",
+  },
+  {
+    ref: "06",
+    slug: "energy-support",
+    name: "Oil, Gas & Energy Support",
+    category: "specialized",
+    short:
+      "Non-regulated support services including procurement, logistics, equipment supply, maintenance support, manpower support and project support for energy and allied-sector requirements.",
+  },
+  {
+    ref: "07",
+    slug: "agriculture",
+    name: "Agriculture & Agro-Allied",
+    category: "specialized",
+    short:
+      "Farming, cultivation, production, processing, packaging, storage, distribution and marketing of agricultural produce and materials, including value-added processing activities.",
+  },
 ] as const;
 
 // Derived only. Nothing below introduces a fact that is not already above.

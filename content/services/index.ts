@@ -1,19 +1,21 @@
 import type { Service, ServiceSlug } from "@/types/service";
 import { SERVICES } from "@/lib/constants";
 import { cargoLogistics } from "./cargo-logistics";
-import { aviationSupport } from "./aviation-support";
-import { airlineAgency } from "./airline-agency";
 import { procurement } from "./procurement";
 import { contracting } from "./contracting";
 import { generalTrading } from "./general-trading";
+import { aviationSupport } from "./aviation-support";
+import { energySupport } from "./energy-support";
+import { agriculture } from "./agriculture";
 
 const bySlug: Record<ServiceSlug, Service> = {
   "cargo-logistics": cargoLogistics,
-  "aviation-support": aviationSupport,
-  "airline-agency": airlineAgency,
   procurement,
   contracting,
   "general-trading": generalTrading,
+  "aviation-support": aviationSupport,
+  "energy-support": energySupport,
+  agriculture,
 };
 
 /**

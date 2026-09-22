@@ -116,6 +116,7 @@ export function Preloader() {
                 alt="Aeronex"
                 fill
                 priority
+                sizes="(max-width: 640px) 192px, 240px"
                 className="object-contain"
               />
             </div>

@@ -15,7 +15,7 @@ const STATS = [
   {
     value: String(SERVICES.length),
     label: "Connected service lines",
-    detail: "Logistics, aviation support, agency, procurement, contracting, trading",
+    detail: "Logistics, procurement, contracting, trading, aviation, energy, agriculture",
   },
   {
     value: "2",

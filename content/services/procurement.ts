@@ -1,27 +1,28 @@
 import type { Service } from "@/types/service";
 
 export const procurement: Service = {
-  ref: "04",
+  ref: "02",
   slug: "procurement",
   name: "Strategic Procurement",
-  h1: "Aviation procurement in Nigeria, quoted landed",
+  category: "core",
+  h1: "Strategic procurement & technical equipment sourcing in Nigeria",
   summary:
-    "Specification-driven technical sourcing with landed freight and customs built into quotes.",
+    "Sourcing, purchasing and supply of industrial, commercial and technical equipment, goods, materials and related requirements.",
   image: {
     src: "/images/services/procurement.jpg",
-    alt: "Industrial procurement warehouse quality inspection of precision aircraft parts",
+    alt: "Industrial procurement warehouse quality inspection of precision machinery and technical goods",
   },
   intro:
-    "Procurement fails in this market at the border, not at the purchase order. Aeronex sources against your specification and quotes landed, so the price you approve is the price that arrives — supplier cost, freight, duty and clearance in one figure. Because we move the cargo ourselves, the delivery date on the quote is a date we control rather than one we pass on.",
+    "Procurement in complex markets fails at the border or through unverified supplier claims, not at the purchase order. Aeronex sources directly against technical specifications and quotes on a true landed-cost basis — covering supplier cost, international freight, duty, and customs clearance in a single transparent figure. Because we control the end-to-end logistics chain in-house, the delivery timeline on our quote is a commitment we control rather than an estimate we pass along.",
   scope: [
-    "Sourcing to a written specification or part number",
-    "Supplier identification, qualification and price comparison",
-    "Landed-cost quotation covering freight, duty and clearance",
-    "Purchase order administration and supplier expediting",
-    "Pre-shipment inspection, certificate of conformity, and quality verification",
-    "Documentation for regulated, industrial, and controlled goods",
-    "Consolidated delivery into Lagos with the freight leg handled in-house",
-    "Vetted international OEM and distributor supplier network",
+    "Sourcing, purchasing, and supply of industrial, commercial, and technical equipment",
+    "Direct procurement of OEM machinery, replacement components, and raw materials",
+    "Comprehensive supplier qualification, vetting, and global price benchmarking",
+    "Transparent landed-cost quotation including international shipping, customs duty, and clearance",
+    "Purchase order administration, milestone tracking, and active supplier expediting",
+    "Pre-shipment technical inspection, conformity verification, and quality documentation",
+    "Statutory import compliance and customs clearance documentation",
+    "Consolidated delivery directly to client project sites and manufacturing facilities",
   ],
   sequence: [
     {
@@ -50,10 +51,10 @@ export const procurement: Service = {
     },
   ],
   seo: {
-    title: "Aviation Procurement Nigeria | Aeronex",
+    title: "Strategic Procurement Nigeria | Industrial Sourcing | Aeronex",
     description:
-      "Aviation procurement Nigeria: sourced to specification and quoted landed into Lagos, with freight, duty and clearance in one figure. Send a specification.",
-    primary: "aviation procurement Nigeria",
-    supporting: ["strategic sourcing Lagos", "spare parts procurement Nigeria"],
+      "Strategic procurement in Nigeria: industrial, commercial, and technical equipment sourced and quoted landed with freight, duty, and clearance included.",
+    primary: "strategic procurement Nigeria",
+    supporting: ["industrial equipment sourcing Lagos", "technical procurement Nigeria"],
   },
 };

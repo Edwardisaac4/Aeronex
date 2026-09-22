@@ -1,63 +1,63 @@
 import type { Service } from "@/types/service";
 
 export const aviationSupport: Service = {
-  ref: "02",
+  ref: "05",
   slug: "aviation-support",
-  name: "Aviation Support Services",
-  h1: "AOG support in Nigeria, from a hangar at MMIA",
+  name: "Aviation & Travel Support",
+  category: "specialized",
+  h1: "Aviation, corporate travel & flight support operations in Nigeria",
   summary:
-    "Critical AOG parts expedited and delivered airside directly to aircraft at Lagos MMIA.",
+    "Flight reservation, routing and ticketing for domestic and international travel, including booking, rebooking, travel scheduling, group and corporate travel coordination, travel advisory and related air transportation logistics.",
   image: {
     src: "/images/services/aviation-support.jpg",
-    alt: "Aircraft maintenance technicians servicing jet engine in hangar at MMIA",
+    alt: "Commercial passenger airliner at modern airport gate with corporate travel concierge desk and flight dispatch",
   },
   intro:
-    "An aircraft on ground is a clock, not a shipment. Aeronex works AOG movements from a hangar on the FAAN Transit Camp Road at MMIA, which puts the part and the aircraft on the same side of the fence. We locate the component, book the fastest lawful routing, carry the paperwork through, and deliver to the maintenance team rather than to a warehouse across the city.",
+    "Aeronex provides specialized aviation and corporate travel coordination backed by operational presence at Murtala Muhammed International Airport (MMIA), Lagos. We manage end-to-end air travel logistics — from domestic and international flight reservations, group routing, and VIP itinerary coordination to rapid AOG (Aircraft on Ground) component expediting directly to airport hangars.",
   scope: [
-    "AOG parts expediting into and out of Lagos",
-    "Aircraft spares and rotable logistics, including core returns",
-    "Hand-carry and dedicated on-board courier movements across international lanes",
-    "Airside ramp delivery directly to maintenance hangars at MMIA",
-    "Ground support coordination with licensed handling agents at MMIA",
-    "Specialized tooling and loan pool equipment movements",
-    "Dangerous goods handling for aviation parts and battery systems",
-    "Dedicated 24/7 flight operations desk and urgent dispatch team",
+    "Domestic and international flight reservation, routing, and ticket issuance",
+    "Corporate travel scheduling, ticket rebooking, and itinerary modifications",
+    "Group travel coordination, executive delegation logistics, and advisory services",
+    "Critical AOG parts expediting, spares logistics, and airside ramp delivery at MMIA",
+    "Coordination with airport ground handling agents and FAAN airside security protocols",
+    "On-board courier (OBC) and urgent hand-carry dispatch for mission-critical shipments",
+    "Dedicated 24/7 flight operations desk and corporate travel concierge support",
   ],
   sequence: [
     {
       code: "01",
-      title: "Call and scope",
+      title: "Requirement & routing",
       detail:
-        "You give the part number, the aircraft, the location and the deadline. We confirm within the same call what routing is achievable and what it depends on.",
+        "You submit passenger schedules, corporate delegation requirements, or AOG component details. We confirm optimal flight options, schedules, and carrier allocations.",
     },
     {
       code: "02",
-      title: "Locate and secure",
+      title: "Booking & confirmation",
       detail:
-        "The component is sourced or collected from your nominated supplier or store, and the release certificate is checked before it is packed.",
+        "Tickets are issued, itineraries are locked in, and supporting airport logistics or airside permits are arranged in advance.",
     },
     {
       code: "03",
-      title: "Move",
+      title: "Coordination & monitoring",
       detail:
-        "The part is booked on the earliest viable service, hand-carried where that is faster, and tracked against the deadline you set rather than against a standard transit time.",
+        "Our operations desk monitors flight status, manages check-in / ramp handover, and responds dynamically to any schedule adjustments.",
     },
     {
       code: "04",
-      title: "Deliver to the aircraft",
+      title: "Execution & closeout",
       detail:
-        "Delivery is made to the maintenance team at the aircraft, with the signed proof of delivery and the release documents returned the same day.",
+        "Travelers arrive seamlessly or cargo parts are received directly at the aircraft, with full documentation and reporting delivered promptly.",
     },
   ],
   seo: {
-    title: "AOG Support Nigeria | Aviation Support | Aeronex",
+    title: "Aviation & Travel Support Nigeria | Flight Operations | Aeronex",
     description:
-      "AOG support Nigeria from a hangar at MMIA, Lagos. Aircraft on ground parts located, flown and delivered to the aircraft, not to a warehouse. Call us.",
-    primary: "AOG support Nigeria, aircraft on ground Lagos",
+      "Aviation and corporate travel support in Lagos, Nigeria: flight reservations, corporate ticketing, travel advisory, and AOG parts logistics from MMIA.",
+    primary: "aviation travel support Nigeria, flight ticketing Lagos",
     supporting: [
-      "AOG parts delivery Nigeria",
-      "aviation ground support MMIA",
-      "aircraft spares logistics Nigeria",
+      "corporate travel management Nigeria",
+      "AOG support Nigeria",
+      "airline ticketing Lagos",
     ],
   },
 };

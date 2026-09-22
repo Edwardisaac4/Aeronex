@@ -22,9 +22,7 @@ export default function Home() {
       <Hero />
       <CredentialStrip />
       <OverviewSection />
-      <ServicesGrid>
-        Connected service disciplines supporting movement, sourcing, project execution, and commercial operations across borders.
-      </ServicesGrid>
+      <ServicesGrid />
       <QuoteBand />
     </>
   );
