@@ -5,11 +5,19 @@ import { Button } from "@/components/system/button";
 import { Reveal } from "@/components/motion/reveal";
 import { COMPANY, CONTACT } from "@/lib/constants";
 
+const DEFAULT_ITEMS = [
+  "Aircraft Charter both local and international VIP movement",
+  "Aircraft Sales",
+  "Airworthiness and Insurance Certifications",
+] as const;
+
 export function QuoteBand({
   title = "Send us the lane and the commodity",
+  items = DEFAULT_ITEMS,
   children,
 }: {
   title?: string;
+  items?: readonly string[];
   children?: React.ReactNode;
 }) {
   return (
@@ -30,17 +38,12 @@ export function QuoteBand({
                 )}
               </SectionHeader>
 
-              {/* 4 required inputs checklist */}
-              <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 max-w-lg">
-                {[
-                  "Weight & Volume Spec",
-                  "Origin Airport / Lane",
-                  "Destination Airport",
-                  "Commodity & Timeline",
-                ].map((item) => (
-                  <div key={item} className="flex items-center gap-2 text-xs text-ink-muted">
-                    <span className="h-1.5 w-1.5 rounded-full bg-accent shrink-0" />
-                    <span className="font-medium">{item}</span>
+              {/* Core capability checklist */}
+              <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 max-w-xl">
+                {items.map((item) => (
+                  <div key={item} className="flex items-start gap-2.5 text-xs text-ink-muted">
+                    <span className="mt-1 h-1.5 w-1.5 rounded-full bg-accent shrink-0" />
+                    <span className="font-medium leading-relaxed">{item}</span>
                   </div>
                 ))}
               </div>
