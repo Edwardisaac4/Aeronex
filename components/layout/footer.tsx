@@ -44,6 +44,26 @@ export function Footer() {
             <p className="mt-5 inline-flex items-center border border-surface-20 bg-card px-3 py-2 font-display text-label-caps uppercase tabular-nums text-navy">
               {COMPANY.rc}
             </p>
+
+            {/* Links to the compliance record so the claim sits one click from its evidence. */}
+            <Link
+              href="/compliance"
+              aria-label="NCAA authorised agent for foreign airlines — view compliance record"
+              className="mt-6 flex max-w-xs flex-col items-center rounded bg-navy p-6 text-center transition-colors hover:bg-navy-80"
+            >
+              <Image
+                src="/images/ncaa-logo.png"
+                alt="Nigerian Civil Aviation Authority"
+                width={64}
+                height={64}
+                className="h-16 w-16"
+              />
+              <span className="mt-4 font-display text-label-caps uppercase leading-relaxed text-white">
+                Authorised agent
+                <br />
+                for foreign airlines
+              </span>
+            </Link>
           </div>
 
           {/* Services */}
