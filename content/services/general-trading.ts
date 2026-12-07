@@ -13,7 +13,7 @@ export const generalTrading: Service = {
     alt: "Global maritime container port terminal with shipping vessels, cargo cranes, and freight distribution",
   },
   intro:
-    "Aeronex operates as a licensed principal across domestic and cross-border commercial trading. By uniting international commodity sourcing, wholesale supply, and dedicated import/export clearance under one corporate roof, we remove the counterparty friction of managing multiple intermediaries across global trade lanes.",
+    "Aeronex operates as a principal across domestic and cross-border commercial trading. By uniting international commodity sourcing, wholesale supply, and dedicated import/export clearance under one corporate roof, we remove the counterparty friction of managing multiple intermediaries across global trade lanes.",
   scope: [
     "Marketing, sales, import, and export of permitted goods and commercial merchandise",
     "Wholesale, retail, and regional distribution of industrial materials and commodities",

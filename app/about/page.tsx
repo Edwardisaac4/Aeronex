@@ -59,7 +59,7 @@ const OPERATIONAL_PILLARS = [
   {
     title: "Operational Discipline",
     description:
-      "Rigorous adherence to international handling protocols, standardized pre-flight checklists, and certified airside safety procedures.",
+      "Rigorous adherence to international handling protocols, standardized pre-flight checklists, and airside safety procedures.",
     image: "/images/pillars/operational-discipline.jpg",
     alt: "Aviation flight operations officer conducting pre-flight safety checklist by an aircraft on the MMIA tarmac",
   },

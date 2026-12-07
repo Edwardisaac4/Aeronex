@@ -51,17 +51,14 @@ export function QuoteBand({
 
             <div data-reveal className="col-span-12 opacity-0 lg:col-span-5">
               <div className="rounded border border-accent/40 bg-surface p-5 sm:p-6 md:p-8 shadow-lg">
-                <div className="flex items-center justify-between border-b border-accent/30 pb-4">
+                <div className="border-b border-accent/30 pb-4">
                   <span className="font-display text-label-caps uppercase text-navy font-bold">
-                    Air Cargo Quotation Desk
-                  </span>
-                  <span className="inline-flex items-center rounded bg-accent/15 px-2.5 py-1 font-display text-[10px] font-bold text-navy">
-                    &lt; 2hr Turnaround
+                    Aircraft Charter
                   </span>
                 </div>
 
                 <p className="mt-4 text-body-md text-ink-muted">
-                  Direct dispatch from our MMIA hangar operations team. Fast, binding freight routing and rates.
+                  Direct dispatch from our MMIA hangar operations team. Fast, binding charter routing and rates.
                 </p>
 
                 <div className="mt-6 flex flex-col gap-3">

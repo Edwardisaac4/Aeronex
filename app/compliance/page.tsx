@@ -37,7 +37,7 @@ export default function CompliancePage() {
         overline="Corporate Standing · Governance"
         accentWord="Verified."
         title="Statutory registrations and regulatory filings."
-        standfirst={`${COMPANY.legalName} (${COMPANY.rc}). Transparent regulatory filings, airport airside authorizations, and civil aviation authority registrations.`}
+        standfirst={`${COMPANY.legalName} (${COMPANY.rc}). Corporate registration, regulatory applications, and airside operating protocols.`}
         imageSrc="/images/hero-hangar-interior.jpg"
         imageAlt="Aeronex corporate compliance and airside operations at Lagos MMIA"
         primaryCta={{
@@ -118,8 +118,7 @@ export default function CompliancePage() {
           </div>
 
           <p className="mt-8 max-w-2xl text-xs sm:text-sm text-ink-muted leading-relaxed">
-            All active filings and certifications are verifiable with the respective regulatory
-            bodies. Contact our compliance desk for verified copies of active corporate documentation.
+            All filings listed are verifiable with the respective regulatory bodies. Contact our compliance desk for verified copies of active corporate documentation.
           </p>
         </Container>
       </section>
