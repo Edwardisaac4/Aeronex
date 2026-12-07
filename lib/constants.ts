@@ -2,7 +2,7 @@
 // client's letterhead before launch and do not alter on your own initiative.
 //
 // The letterhead lists a personal Gmail address. It is not written down here and must not
-// ship. `email` stays a TK until a corporate domain address exists.
+// ship. `email` is the corporate address on aeronex.org, the domain verified for sending.
 
 export const COMPANY = {
   legalName: "Aeronex Integrated Service Ltd",
@@ -84,7 +84,7 @@ const phoneDigits = COMPANY.phone.replace(/\D/g, "");
 export const CONTACT = {
   telHref: `tel:+${phoneDigits}`,
   whatsappHref: `https://wa.me/${phoneDigits}`,
-  email: "info@aeronex.com.ng",
+  email: "admin@aeronex.org",
 } as const;
 
 // Geo coordinates for the LocalBusiness JSON-LD.

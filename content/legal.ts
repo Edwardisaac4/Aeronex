@@ -33,7 +33,7 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
   },
   {
     heading: "Your rights",
-    body: "Under the NDPA 2023, you have the right to request access to your personal data, rectify inaccuracies, request erasure where applicable, and object to unwarranted processing. Contact our privacy team at info@aeronex.com.ng to exercise these rights.",
+    body: "Under the NDPA 2023, you have the right to request access to your personal data, rectify inaccuracies, request erasure where applicable, and object to unwarranted processing. Contact our privacy team at admin@aeronex.org to exercise these rights.",
   },
   {
     heading: "Cookies",
@@ -41,7 +41,7 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
   },
   {
     heading: "Complaints and contact",
-    body: "For inquiries regarding our privacy practices or data processing, please contact us at info@aeronex.com.ng or +234 808 452 7523. You also have the right to lodge a complaint with the Nigeria Data Protection Commission (NDPC).",
+    body: "For inquiries regarding our privacy practices or data processing, please contact us at admin@aeronex.org or +234 808 452 7523. You also have the right to lodge a complaint with the Nigeria Data Protection Commission (NDPC).",
   },
 ];
 
