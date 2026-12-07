@@ -141,7 +141,7 @@ export const PROOF_POINTS: ProofPoint[] = [
     code: "04",
     title: "Filed, not implied",
     detail:
-      "Every registration is published on the compliance page with its authority and its status, including the ones still in application.",
+      "Every registration is published on the compliance page with its authority and its status.",
   },
 ];
 

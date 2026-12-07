@@ -586,7 +586,7 @@ export default function AboutPage() {
                 </p>
 
                 <p className="mt-4 text-body-md text-ink-muted">
-                  The application to be registered as an agent of a foreign airline is currently with the Nigerian Civil Aviation Authority (NCAA). Every corporate filing and status is openly documented on our compliance directory.
+                  Aeronex is registered with the Nigerian Civil Aviation Authority (NCAA) as an agent of foreign airlines. Every corporate filing and status is openly documented on our compliance directory.
                 </p>
 
                 <div className="mt-8">

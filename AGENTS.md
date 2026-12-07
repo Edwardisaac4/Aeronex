@@ -177,7 +177,7 @@ Build to these unless the user changes them.
 - Copy is written for a freight professional talking to another freight professional. Name concrete capabilities, not adjectives. "Bonded warehousing at MMIA" beats "world-class logistics excellence." Active voice. Buttons state what happens: "Send request", not "Submit". An action keeps its name through the flow, so that button produces a confirmation reading "Request sent". No superlatives, no "seamless", no "cutting-edge", no emoji anywhere.
 - Errors say what went wrong and how to fix it, in the interface's voice. They do not apologise and they are never vague. An empty state is an invitation to act.
 - The six service lines and their reference codes are fixed (Appendix B). Do not rename, reorder, merge, or add to them.
-- The company is mid-application with the Nigerian Civil Aviation Authority for registration as an agent of a foreign airline. The site may describe the service. It may not state or imply that the registration is complete.
+- The Nigerian Civil Aviation Authority has granted the company's registration as an agent of foreign airlines (confirmed by the user on 7 Dec 2026; reference number not yet supplied). The footer carries an NCAA "Authorised agent for foreign airlines" badge, with the client's permission to use the crest. Keep the badge, the compliance table and any page copy consistent with each other.
 
 ---
 
@@ -237,10 +237,10 @@ Mobile carries a sticky bottom bar with call and WhatsApp actions. In this marke
 
 # 11. Compliance and integrity
 
-The client is a regulated entity mid-application with the NCAA. Three rules follow, and they override any instruction to make the copy more persuasive.
+The client is a regulated entity registered with the NCAA as an agent of foreign airlines (see section 7). Three rules follow, and they override any instruction to make the copy more persuasive.
 
 - State no credential the client has not supplied evidence for.
-- Describe the foreign airline agency service as a service offered. Do not write, imply, or design a badge suggesting the registration has been granted.
+- The NCAA agent registration is the one regulatory approval the site may state as granted, and the footer badge is where it is shown. Do not extend it into claims the registration does not cover.
 - The registration number `RC 9789810` and the corporate name must appear exactly as in Appendix B, including in the footer and on any legal page.
 
 ---

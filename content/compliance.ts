@@ -1,8 +1,9 @@
 import type { ComplianceRow } from "@/types/compliance";
 
 // This table is a legal document, not marketing copy. Two facts are evidenced: the corporate
-// name and the RC number on the client's letterhead, and the NCAA foreign airline agent
-// application the client has described as in progress. The FAAN and NCS rows state protocols
+// name and the RC number on the client's letterhead, and the NCAA registration as an agent of
+// foreign airlines, confirmed granted by the client on 7 Dec 2026 (reference number not yet
+// supplied, so the ref reads "—"). The footer badge states the same fact. The FAAN and NCS rows state protocols
 // the company operates to, not registrations, so they carry no reference and read Active. Do
 // not add a row from inference, from what a company of this type would normally hold, or from
 // the service copy — a false compliance claim is a liability for the client, not a copy problem
@@ -17,11 +18,11 @@ export const complianceRows: ComplianceRow[] = [
     note: "Incorporated under the Companies and Allied Matters Act, Federal Republic of Nigeria (20 Aug 2026).",
   },
   {
-    ref: "Pending",
-    document: "Registration as an Agent of a Foreign Airline",
+    ref: "—",
+    document: "Registration as an Agent of Foreign Airlines",
     authority: "Nigerian Civil Aviation Authority (NCAA)",
-    status: "application-in-progress",
-    note: "Formal application lodged and under regulatory consideration for foreign carrier representation.",
+    status: "registered",
+    note: "Registered by the NCAA as an agent of foreign airlines.",
   },
   {
     ref: "—",

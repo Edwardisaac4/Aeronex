@@ -12,7 +12,7 @@ import { absoluteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Compliance and Registrations",
   description:
-    "Aeronex registrations and regulatory filings: CAC incorporation, the NCAA foreign airline agent application, and every document still outstanding.",
+    "Aeronex registrations and regulatory filings: CAC incorporation, NCAA registration as an agent of foreign airlines, and airside operating protocols.",
   alternates: { canonical: absoluteUrl("/compliance") },
 };
 
@@ -47,7 +47,7 @@ export default function CompliancePage() {
         telemetryItems={[
           { label: "RC Number", value: COMPANY.rc },
           { label: "Incorporation", value: "Active · CAC Nigeria" },
-          { label: "NCAA Filing", value: "In Progress" },
+          { label: "NCAA Agent", value: "Registered" },
           { label: "Base Ops", value: "MMIA Airside" },
         ]}
       />
@@ -61,9 +61,8 @@ export default function CompliancePage() {
             <p className="mt-3 text-body-md text-ink leading-relaxed">
               Aeronex maintains transparent regulatory compliance across all operating disciplines.
               Corporate registration, airport airside access protocols, and statutory filings are
-              regularly maintained. The application for registration as an agent of a foreign
-              airline is formally lodged with the Nigerian Civil Aviation Authority (NCAA) and
-              is in progress.
+              regularly maintained. Aeronex is registered with the Nigerian Civil Aviation
+              Authority (NCAA) as an agent of foreign airlines.
             </p>
           </div>
 
